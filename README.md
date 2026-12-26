@@ -31,18 +31,6 @@
 
 Mã nguồn: [`Sleep_Calculator`](Sleep_Calculator)
 
-### Cách chạy
-
-```bash
-git clone https://github.com/teddieV/63131839-AndroidProgramming.git
-```
-
-1. Mở thư mục `Sleep_Calculator` bằng Android Studio (mở đúng thư mục này, không mở cả repo).
-2. Chờ Gradle đồng bộ xong.
-3. Chạy trên máy ảo hoặc điện thoại Android 7.0 (API 24) trở lên.
-
-Các bài tập bên dưới cũng chạy theo cách này.
-
 <details>
 <summary>Xem thêm mockup</summary>
 <br>
