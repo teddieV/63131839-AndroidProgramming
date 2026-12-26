@@ -39,14 +39,9 @@ Mã nguồn: [`Sleep_Calculator`](Sleep_Calculator)
 
 ### Luồng màn hình
 
-```mermaid
-flowchart LR
-  A[SplashActivity<br>chờ 3 giây] --> B[OnboardingActivity<br>giới thiệu]
-  B --> C[MainActivity<br>chọn giờ]
-  C -->|giờ muốn dậy| D[ResultActivity<br>6 mốc giờ]
-  C -->|ngủ ngay bây giờ| D
-  D -->|quay lại| C
-```
+<p align="center">
+  <img src="docs/images/screen-flow.png" width="100%" alt="Màn hình chào, tới giới thiệu, tới chọn giờ, tới kết quả. Từ chọn giờ có hai nút: tính giờ đi ngủ và tính giờ thức dậy. Từ kết quả có nút quay lại">
+</p>
 
 <details>
 <summary>Xem thêm mockup</summary>
