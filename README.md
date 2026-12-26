@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  Bài tập và đồ án môn Lập trình thiết bị di động, 2025<br>
+  Bài tập và đồ án môn Lập trình thiết bị di động<br>
   <b>Java</b> · <b>Android Studio</b> · <b>minSdk 24</b>
 </p>
 
